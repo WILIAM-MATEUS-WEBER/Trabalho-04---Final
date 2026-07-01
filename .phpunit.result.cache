@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"Tests\\PedidoApiTest::testListagemDePedidosRetornaHttp200":0.008,"Tests\\PedidoApiTest::testEstruturaDoJsonDePedidoContemCamposObrigatorios":0.001,"Tests\\PedidoApiTest::testBuscaPorIdInexistenteRetornaHttp404":0,"Tests\\PedidoApiTest::testValorTotalDoPedidoCorrespondeASomaDosItens":0.003}}

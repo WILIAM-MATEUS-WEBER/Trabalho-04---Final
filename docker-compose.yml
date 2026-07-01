@@ -1,0 +1,7 @@
+services:
+  api-pedidos:
+    build: .
+    container_name: restauranteos-pedidos-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

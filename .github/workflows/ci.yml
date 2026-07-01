@@ -1,0 +1,47 @@
+name: CI - API Pedidos RestauranteOS
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-test-lint:
+    name: Build, Testes e Lint
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Configurar PHP 8.1
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.1'
+          extensions: mbstring, json
+          coverage: xdebug
+
+      - name: Cache de dependências do Composer
+        uses: actions/cache@v4
+        with:
+          path: ~/.composer/cache
+          key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
+          restore-keys: ${{ runner.os }}-composer-
+
+      - name: Instalar dependências (Composer)
+        run: composer install --prefer-dist --no-progress
+
+      - name: Lint (PHP_CodeSniffer - padrão PSR-12)
+        run: composer run lint
+
+      - name: Rodar testes unitários (PHPUnit)
+        run: vendor/bin/phpunit --testdox --coverage-text=coverage.txt --colors=never
+
+      - name: Upload do relatório de cobertura
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-cobertura
+          path: coverage.txt
+          if-no-files-found: ignore

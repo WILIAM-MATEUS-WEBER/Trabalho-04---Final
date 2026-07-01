@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "mesa": 4,
+    "cliente": "Marcos Vinícius Silva",
+    "itens": [
+      { "nome": "Feijoada Completa", "quantidade": 1, "preco_unitario": 42.90 },
+      { "nome": "Caipirinha", "quantidade": 2, "preco_unitario": 14.00 }
+    ],
+    "forma_pagamento": "cartao_credito",
+    "status": "entregue",
+    "data_hora": "2026-06-28T12:15:00-03:00",
+    "valor_total": 70.90
+  },
+  {
+    "id": 2,
+    "mesa": 7,
+    "cliente": "Ana Carolina Pereira",
+    "itens": [
+      { "nome": "Picanha na Chapa", "quantidade": 1, "preco_unitario": 58.50 },
+      { "nome": "Arroz Branco", "quantidade": 1, "preco_unitario": 8.00 },
+      { "nome": "Farofa", "quantidade": 1, "preco_unitario": 6.50 }
+    ],
+    "forma_pagamento": "pix",
+    "status": "em_preparo",
+    "data_hora": "2026-06-29T19:42:00-03:00",
+    "valor_total": 73.00
+  },
+  {
+    "id": 3,
+    "mesa": 2,
+    "cliente": "João Pedro Costa",
+    "itens": [
+      { "nome": "Strogonoff de Frango", "quantidade": 1, "preco_unitario": 34.90 },
+      { "nome": "Suco de Laranja", "quantidade": 1, "preco_unitario": 9.00 }
+    ],
+    "forma_pagamento": "dinheiro",
+    "status": "entregue",
+    "data_hora": "2026-06-29T13:05:00-03:00",
+    "valor_total": 43.90
+  },
+  {
+    "id": 4,
+    "mesa": 1,
+    "cliente": "Fernanda Lima",
+    "itens": [
+      { "nome": "Salmão Grelhado", "quantidade": 1, "preco_unitario": 62.00 },
+      { "nome": "Água com Gás", "quantidade": 1, "preco_unitario": 6.00 }
+    ],
+    "forma_pagamento": "cartao_debito",
+    "status": "cancelado",
+    "data_hora": "2026-06-27T20:10:00-03:00",
+    "valor_total": 68.00
+  },
+  {
+    "id": 5,
+    "mesa": 9,
+    "cliente": "Ricardo Almeida",
+    "itens": [
+      { "nome": "Moqueca de Peixe", "quantidade": 1, "preco_unitario": 55.00 },
+      { "nome": "Pirão", "quantidade": 1, "preco_unitario": 7.00 },
+      { "nome": "Cerveja Long Neck", "quantidade": 3, "preco_unitario": 9.50 }
+    ],
+    "forma_pagamento": "pix",
+    "status": "em_preparo",
+    "data_hora": "2026-06-29T21:00:00-03:00",
+    "valor_total": 90.50
+  },
+  {
+    "id": 6,
+    "mesa": 5,
+    "cliente": "Beatriz Souza",
+    "itens": [
+      { "nome": "Lasanha à Bolonhesa", "quantidade": 1, "preco_unitario": 32.00 },
+      { "nome": "Refrigerante Lata", "quantidade": 1, "preco_unitario": 6.50 }
+    ],
+    "forma_pagamento": "cartao_credito",
+    "status": "entregue",
+    "data_hora": "2026-06-28T18:30:00-03:00",
+    "valor_total": 38.50
+  },
+  {
+    "id": 7,
+    "mesa": 3,
+    "cliente": "Lucas Martins",
+    "itens": [
+      { "nome": "Risoto de Camarão", "quantidade": 1, "preco_unitario": 48.00 },
+      { "nome": "Taça de Vinho Branco", "quantidade": 2, "preco_unitario": 18.00 }
+    ],
+    "forma_pagamento": "cartao_credito",
+    "status": "em_aberto",
+    "data_hora": "2026-06-29T22:10:00-03:00",
+    "valor_total": 84.00
+  },
+  {
+    "id": 8,
+    "mesa": 6,
+    "cliente": "Juliana Rocha",
+    "itens": [
+      { "nome": "Pizza Margherita", "quantidade": 1, "preco_unitario": 39.90 },
+      { "nome": "Refrigerante 2L", "quantidade": 1, "preco_unitario": 12.00 }
+    ],
+    "forma_pagamento": "dinheiro",
+    "status": "entregue",
+    "data_hora": "2026-06-26T20:45:00-03:00",
+    "valor_total": 51.90
+  },
+  {
+    "id": 9,
+    "mesa": 8,
+    "cliente": "Gabriel Henrique Tavares",
+    "itens": [
+      { "nome": "Costela no Bafo", "quantidade": 1, "preco_unitario": 49.90 },
+      { "nome": "Mandioca Frita", "quantidade": 1, "preco_unitario": 15.00 },
+      { "nome": "Caipirinha", "quantidade": 1, "preco_unitario": 14.00 }
+    ],
+    "forma_pagamento": "pix",
+    "status": "em_preparo",
+    "data_hora": "2026-06-29T20:20:00-03:00",
+    "valor_total": 78.90
+  },
+  {
+    "id": 10,
+    "mesa": 10,
+    "cliente": "Camila Ferreira",
+    "itens": [
+      { "nome": "Salada Caesar com Frango", "quantidade": 1, "preco_unitario": 28.00 },
+      { "nome": "Água Mineral", "quantidade": 1, "preco_unitario": 5.00 }
+    ],
+    "forma_pagamento": "cartao_debito",
+    "status": "entregue",
+    "data_hora": "2026-06-29T12:50:00-03:00",
+    "valor_total": 33.00
+  },
+  {
+    "id": 11,
+    "mesa": 4,
+    "cliente": "Pedro Henrique Nunes",
+    "itens": [
+      { "nome": "Filé à Parmegiana", "quantidade": 1, "preco_unitario": 46.50 },
+      { "nome": "Arroz Branco", "quantidade": 1, "preco_unitario": 8.00 },
+      { "nome": "Cerveja Long Neck", "quantidade": 2, "preco_unitario": 9.50 }
+    ],
+    "forma_pagamento": "pix",
+    "status": "entregue",
+    "data_hora": "2026-06-25T19:15:00-03:00",
+    "valor_total": 73.50
+  },
+  {
+    "id": 12,
+    "mesa": 2,
+    "cliente": "Larissa Gomes",
+    "itens": [
+      { "nome": "Tilápia Grelhada", "quantidade": 1, "preco_unitario": 39.90 },
+      { "nome": "Suco de Laranja", "quantidade": 1, "preco_unitario": 9.00 }
+    ],
+    "forma_pagamento": "cartao_credito",
+    "status": "cancelado",
+    "data_hora": "2026-06-24T13:30:00-03:00",
+    "valor_total": 48.90
+  }
+]
